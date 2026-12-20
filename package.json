@@ -34,20 +34,20 @@
   "devDependencies": {
     "@babel/core": "^7.28.0",
     "@babel/preset-typescript": "^7.27.1",
-    "@opencode/plugin": "2.2.5",
-    "@opentui/core": "0.8.1",
-    "@opentui/solid": "0.8.1",
+    "@opencode/plugin": "2.6.6",
+    "@opentui/core": "0.9.18",
+    "@opentui/solid": "0.9.18",
     "@types/node": "^26.1.2",
     "babel-preset-solid": "^1.9.12",
-    "effect": "4.0.6",
-    "solid-js": "1.9.15",
+    "effect": "4.1.0",
+    "solid-js": "1.9.17",
     "typescript": "7.0.2"
   },
   "peerDependencies": {
-    "@opencode/plugin": "^2.2.0",
-    "@opentui/core": ">=0.8.1",
-    "@opentui/solid": ">=0.8.1",
-    "effect": "^4.0.0",
+    "@opencode/plugin": "^2.6.0",
+    "@opentui/core": ">=0.9.18",
+    "@opentui/solid": ">=0.9.18",
+    "effect": "^4.1.0",
     "solid-js": "^1.9.0"
   },
   "engines": {
