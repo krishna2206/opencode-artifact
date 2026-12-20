@@ -818,7 +818,6 @@ function ArtifactPanel(props: { ctx: Ctx; input: PanelInput; options: Options })
                             syntaxStyle={syntax()}
                             content={block.raw.trimEnd()}
                             conceal
-                            internalBlockMode="top-level"
                             tableOptions={{ style: "grid", cellPaddingX: 1 }}
                             fg={markdownText()}
                             bg={block.comments.length > 0 ? commentedBackground() : undefined}
